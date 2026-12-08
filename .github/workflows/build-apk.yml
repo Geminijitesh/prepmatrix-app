@@ -13,7 +13,195 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Generate Android Project
-        run: python3 -c "import base64,zlib,json,os; files=json.loads(zlib.decompress(base64.b64decode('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'))); [os.makedirs(os.path.dirname(k),exist_ok=True) for k in files if os.path.dirname(k)]; [open(k,'w').write(v) for k,v in files.items()]; print('OK',len(files))"
+        run: |
+          mkdir -p app/src/main/java/com/prepmatrix/app
+          cat << 'EOF' > settings.gradle
+          pluginManagement {
+              repositories {
+                  google()
+                  mavenCentral()
+                  gradlePluginPortal()
+              }
+          }
+          dependencyResolutionManagement {
+              repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+              repositories {
+                  google()
+                  mavenCentral()
+              }
+          }
+          rootProject.name = "Prepmatrix"
+          include(":app")
+          EOF
+
+          cat << 'EOF' > build.gradle
+          plugins {
+              id 'com.android.application' version '8.5.2' apply false
+          }
+          EOF
+
+          cat << 'EOF' > gradle.properties
+          org.gradle.jvmargs=-Xmx2048m -Dfile.encoding=UTF-8
+          EOF
+
+          cat << 'EOF' > app/build.gradle
+          plugins {
+              id 'com.android.application'
+          }
+          android {
+              namespace 'com.prepmatrix.app'
+              compileSdk 34
+              defaultConfig {
+                  applicationId "com.prepmatrix.app"
+                  minSdk 24
+                  targetSdk 34
+                  versionCode 1
+                  versionName "1.0"
+              }
+              compileOptions {
+                  sourceCompatibility JavaVersion.VERSION_17
+                  targetCompatibility JavaVersion.VERSION_17
+              }
+          }
+          EOF
+
+          cat << 'EOF' > app/src/main/AndroidManifest.xml
+          <?xml version="1.0" encoding="utf-8"?>
+          <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+              <uses-permission android:name="android.permission.INTERNET" />
+              <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+              <application
+                  android:allowBackup="true"
+                  android:label="Prepmatrix"
+                  android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar"
+                  android:usesCleartextTraffic="true">
+                  <activity
+                      android:name=".MainActivity"
+                      android:configChanges="orientation|screenSize|keyboardHidden"
+                      android:exported="true"
+                      android:windowSoftInputMode="adjustResize">
+                      <intent-filter>
+                          <action android:name="android.intent.action.MAIN" />
+                          <category android:name="android.intent.category.LAUNCHER" />
+                      </intent-filter>
+                  </activity>
+              </application>
+          </manifest>
+          EOF
+
+          cat << 'EOF' > app/src/main/java/com/prepmatrix/app/MainActivity.java
+          package com.prepmatrix.app;
+
+          import android.annotation.SuppressLint;
+          import android.app.Activity;
+          import android.content.Intent;
+          import android.net.Uri;
+          import android.os.Bundle;
+          import android.view.View;
+          import android.webkit.CookieManager;
+          import android.webkit.ValueCallback;
+          import android.webkit.WebChromeClient;
+          import android.webkit.WebResourceRequest;
+          import android.webkit.WebSettings;
+          import android.webkit.WebView;
+          import android.webkit.WebViewClient;
+          import android.widget.FrameLayout;
+          import android.widget.ProgressBar;
+
+          public class MainActivity extends Activity {
+              private static final String TARGET_URL = "https://prepmatrix.com";
+              private static final int FILE_CHOOSER_REQ = 1001;
+              private WebView webView;
+              private ProgressBar progressBar;
+              private ValueCallback<Uri[]> filePathCallback;
+
+              @SuppressLint("SetJavaScriptEnabled")
+              @Override
+              protected void onCreate(Bundle savedInstanceState) {
+                  super.onCreate(savedInstanceState);
+                  FrameLayout root = new FrameLayout(this);
+                  webView = new WebView(this);
+                  progressBar = new ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal);
+                  progressBar.setMax(100);
+                  progressBar.setVisibility(View.GONE);
+                  FrameLayout.LayoutParams pbParams = new FrameLayout.LayoutParams(
+                          FrameLayout.LayoutParams.MATCH_PARENT, 8);
+                  root.addView(webView, new FrameLayout.LayoutParams(
+                          FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
+                  root.addView(progressBar, pbParams);
+                  setContentView(root);
+
+                  WebSettings s = webView.getSettings();
+                  s.setJavaScriptEnabled(true);
+                  s.setDomStorageEnabled(true);
+                  s.setDatabaseEnabled(true);
+                  s.setLoadWithOverviewMode(true);
+                  s.setUseWideViewPort(true);
+                  s.setSupportZoom(true);
+                  s.setBuiltInZoomControls(true);
+                  s.setDisplayZoomControls(false);
+
+                  CookieManager cm = CookieManager.getInstance();
+                  cm.setAcceptCookie(true);
+                  cm.setAcceptThirdPartyCookies(webView, true);
+
+                  webView.setWebViewClient(new WebViewClient() {
+                      @Override
+                      public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest req) {
+                          String url = req.getUrl().toString();
+                          if (url.startsWith("http://") || url.startsWith("https://")) return false;
+                          try { startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url))); } catch (Exception ignored) {}
+                          return true;
+                      }
+                      @Override
+                      public void onPageFinished(WebView view, String url) {
+                          CookieManager.getInstance().flush();
+                      }
+                  });
+
+                  webView.setWebChromeClient(new WebChromeClient() {
+                      @Override
+                      public void onProgressChanged(WebView view, int p) {
+                          if (p < 100) { progressBar.setVisibility(View.VISIBLE); progressBar.setProgress(p); }
+                          else { progressBar.setVisibility(View.GONE); }
+                      }
+                      @Override
+                      public boolean onShowFileChooser(WebView w, ValueCallback<Uri[]> cb, FileChooserParams p) {
+                          if (filePathCallback != null) filePathCallback.onReceiveValue(null);
+                          filePathCallback = cb;
+                          try { startActivityForResult(p.createIntent(), FILE_CHOOSER_REQ); }
+                          catch (Exception e) { filePathCallback = null; return false; }
+                          return true;
+                      }
+                  });
+
+                  if (savedInstanceState != null) webView.restoreState(savedInstanceState);
+                  else webView.loadUrl(TARGET_URL);
+              }
+
+              @Override
+              protected void onActivityResult(int req, int res, Intent data) {
+                  if (req == FILE_CHOOSER_REQ && filePathCallback != null) {
+                      Uri[] out = (res == RESULT_OK && data != null && data.getDataString() != null)
+                              ? new Uri[]{Uri.parse(data.getDataString())} : null;
+                      filePathCallback.onReceiveValue(out);
+                      filePathCallback = null;
+                  }
+              }
+
+              @Override
+              public void onBackPressed() {
+                  if (webView.canGoBack()) webView.goBack();
+                  else super.onBackPressed();
+              }
+
+              @Override
+              protected void onSaveInstanceState(Bundle outState) {
+                  super.onSaveInstanceState(outState);
+                  webView.saveState(outState);
+              }
+          }
+          EOF
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
